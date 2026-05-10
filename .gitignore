@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+serviceAccountKey.json
+firebase-admin/serviceAccountKey.json
+secure-connect-bundle.zip
+*.key
+*.pem
+.DS_Store
