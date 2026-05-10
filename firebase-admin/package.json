@@ -1,0 +1,9 @@
+{
+  "name": "ejemplo-firebase-admin",
+  "version": "1.0.0",
+  "description": "Ejemplo de conexión a Firestore con Firebase Admin SDK",
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.0.0"
+  }
+}

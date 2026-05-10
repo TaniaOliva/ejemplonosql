@@ -1,0 +1,9 @@
+{
+  "name": "ejemplo-ioredis",
+  "version": "1.0.0",
+  "description": "Ejemplo de conexión a Redis con ioredis",
+  "main": "index.js",
+  "dependencies": {
+    "ioredis": "^5.3.0"
+  }
+}

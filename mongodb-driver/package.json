@@ -1,0 +1,9 @@
+{
+  "name": "ejemplo-mongodb-driver",
+  "version": "1.0.0",
+  "description": "Ejemplo de conexión a MongoDB con el driver nativo oficial",
+  "main": "index.js",
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ejemplo-cassandra-driver",
+  "version": "1.0.0",
+  "description": "Ejemplo de conexión a Apache Cassandra con cassandra-driver",
+  "main": "index.js",
+  "dependencies": {
+    "cassandra-driver": "^4.7.0"
+  }
+}
